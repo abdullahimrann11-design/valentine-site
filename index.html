@@ -1,0 +1,103 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Happy Valentine ❤️</title>  <style>  
+body{  
+  margin:0;  
+  font-family: 'Poppins', sans-serif;  
+  background: linear-gradient(135deg,#ff4b6e,#ff9a9e);  
+  height:100vh;  
+  display:flex;  
+  justify-content:center;  
+  align-items:center;  
+  text-align:center;  
+  color:white;  
+}  
+  
+.container{  
+  background: rgba(0,0,0,0.3);  
+  padding:40px;  
+  border-radius:20px;  
+  width:90%;  
+  max-width:500px;  
+  box-shadow:0 0 25px rgba(0,0,0,0.4);  
+}  
+  
+h1{  
+  font-size:2.5rem;  
+}  
+  
+button{  
+  padding:12px 25px;  
+  border:none;  
+  border-radius:30px;  
+  font-size:18px;  
+  margin:10px;  
+  cursor:pointer;  
+  transition:0.3s;  
+}  
+  
+.yes{  
+  background:#00ffae;  
+  color:black;  
+}  
+  
+.no{  
+  background:#ff2e63;  
+  color:white;  
+}  
+  
+button:hover{  
+  transform:scale(1.1);  
+}  
+  
+.hidden{  
+  display:none;  
+}  
+  
+.letter{  
+  text-align:left;  
+  margin-top:20px;  
+  font-size:18px;  
+  line-height:1.6;  
+}  
+</style>  </head>  <body>  <div class="container">    <!-- First Screen -->    <div id="start">  
+    <h1>💝 Happy Valentine 💝</h1>  
+    <p>Someone has a question for you...</p>  
+    <button onclick="startGame()">Open</button>  
+  </div>    <!-- Yes No Game -->    <div id="game" class="hidden">  
+    <h1>Will You Be My Valentine?</h1>  
+    <button class="yes" onclick="showLetter()">Yes ❤️</button>  
+    <button class="no" onclick="showLetter()">No 😢</button>  
+  </div>    <!-- Letter -->    <div id="letterBox" class="hidden">  
+    <h1>💌 For You</h1>  
+    <div class="letter">  
+      When I met you, it became one of the best days of my life.    
+      Your presence brought a peace and happiness I didn’t even know I needed.  I know you are busy with your life, your dreams, and your responsibilities.    
+  Sometimes I said things the wrong way, and I am truly sorry for that.  
+
+  I never wanted to hurt you. I only ever wanted to be someone who makes you smile,  
+  someone who stands beside you, someone who supports you in every phase of life.  
+
+  You are special to me in a way words can’t fully explain.    
+  I don’t just like you — I deeply care about you.  
+
+  No matter what happens, I will always respect you, care for you,  
+  and wish happiness for you.  
+
+  You are someone I never wanted to lose. ❤️  
+</div>
+
+  </div>  </div>  <script>  
+function startGame(){  
+  document.getElementById("start").classList.add("hidden");  
+  document.getElementById("game").classList.remove("hidden");  
+}  
+  
+function showLetter(){  
+  document.getElementById("game").classList.add("hidden");  
+  document.getElementById("letterBox").classList.remove("hidden");  
+}  
+</script>  </body>  
+</html> 
